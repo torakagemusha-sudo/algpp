@@ -1,0 +1,17 @@
+{
+  "name": "algpp-preview",
+  "version": "0.1.0-dev.1",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "algpp": "bin/algpp.js"
+  },
+  "scripts": {
+    "test": "node --test tests/runtime.test.js"
+  },
+  "description": "ALG++ mathematical programming language — reference implementation"
+}
